@@ -33,6 +33,7 @@ nodes:
   - id: product
     display: { label: Product check }
     command: product
+    mutates_checkout: false
     asks: true
     output_format:
       type: object

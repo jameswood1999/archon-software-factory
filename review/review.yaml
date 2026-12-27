@@ -35,6 +35,7 @@ nodes:
   - id: review
     display: { label: Code review }
     command: review
+    mutates_checkout: false
     # An answer that still fails its schema after the provider's own corrections gets one
     # fresh attempt instead of failing the whole stage. `schema_unmet` retries that and the
     # transient failures, and not an unknown failure, which is how Claude and Codex report a
